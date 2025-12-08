@@ -12,6 +12,7 @@ class Controlador {
         try {
             const pedidos = await this.#servicio.obtenerPedidos()
             res.json(pedidos)
+            
         }
         catch(error) {
             res.status(500).json({error: error.message})
@@ -27,7 +28,11 @@ class Controlador {
 
             const pedidoGuardado = await this.#servicio.guardarPedido(pedido)
             res.json(pedidoGuardado)
+
+            
         }
+
+        
         catch(error) {
             res.status(500).json({error: error.message})
         }

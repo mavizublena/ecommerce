@@ -21,8 +21,14 @@ class Servicio {
     }
 
     guardarProducto = async producto => {
+    try{
+         const productoGuardado = await this.#model.guardarProducto(producto)
+            return productoGuardado
+            }
+         catch(error) {
+            res.status(500).json({error: error.message})
         //validación específica
-        const res = validar(producto)
+        /* const res = validar(producto)
         if(res.result) {
             const productoGuardado = await this.#model.guardarProducto(producto)
             return productoGuardado
@@ -30,8 +36,9 @@ class Servicio {
         else {
             //console.log(res.error)
             throw new Error(res.error.details[0].message)
-        }
+        } */
     }
+}
 
     actualizarProducto = async (id, producto) => {
         const productoActualizado = await this.#model.actualizarProducto(id, producto)

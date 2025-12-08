@@ -3,28 +3,28 @@
 		"fyh": "27/10/2025, 11:17:09",
 		"pedido": [
 			{
-				"nombre": "Mesa",
-				"precio": 234,
-				"stock": 100,
-				"marca": "Pinolandia",
-				"categoria": "Mueble",
-				"detalles": "Laqueada",
-				"foto": "https://1.bp.blogspot.com/pw/ACtC-3eHEQFm6XdrNQqkLtgofuAL9VB7VZSijc5hIE2i3jUihoPUkyvMaixgjhZaxbSuapnv-m1HFjCWeffIdsp92XFadmot_9ZMK2xelbeTZELK_jS92PvEcDijQbAp8VLMfuGyAz-_aeAZM5xNYQH9GdTM=s692-no?authuser=0",
+				"nombre": "yogurtera ",
+				"precio": 3654,
+				"stock": 11,
+				"marca": "yelmo",
+				"categoria": "electrodomestico",
+				"detalles": "1.5 litros , yogur griego",
+				"foto": "https://images.fravega.com/f300/c08e9b42e03e72e16e414594c2de1d95.jpg.webp",
 				"envio": true,
 				"id": "2",
-				"cantidad": 1
+				"cantidad": 2
 			},
 			{
-				"nombre": "Mouse",
-				"precio": 678,
-				"stock": 22,
-				"marca": "Genius",
-				"categoria": "PC",
-				"detalles": "Color negro",
-				"foto": "https://i5.walmartimages.com/seo/Wired-Mouse-USB-Wired-Computer-Mouse-Mice-1600DPI-3-Adjustable-Levels-4-Button-Ergonomic-Mice-Home-and-Office-Mouse-for-Laptop-PC-Desktop-Notebook_4020cf95-c28d-4fef-9bfa-205a70203442.9b93a603eca5d01ee0dbd14875a59d01.jpeg",
-				"envio": false,
+				"nombre": "juguera",
+				"precio": 365,
+				"stock": 5,
+				"marca": "acme",
+				"categoria": "electrodomestico",
+				"detalles": "potencia 900 watt",
+				"foto": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQGJFYI5zklhhvzpVauLKWx6lFyX0B5qf6eDwZ4xs5gxnxH2i6W_GXxGuZR1Nlxylksi_DNUXnoCpr-EvJoteDTHeNXKKCnO6_lrEnPBAaswebsOysEnCgc40z0YCwx7-gzoyYNrJE&usqp=CAc",
+				"envio": true,
 				"id": "3",
-				"cantidad": 2
+				"cantidad": 1
 			}
 		],
 		"id": "1"
@@ -33,72 +33,211 @@
 		"fyh": "27/10/2025, 11:18:02",
 		"pedido": [
 			{
-				"nombre": "DDR",
-				"precio": 34567,
-				"stock": 88,
-				"marca": "Kingston",
-				"categoria": "Memoria",
-				"detalles": "32GB",
-				"foto": "https://mexx-img-2019.s3.amazonaws.com/Memoria-Ram-DDR4-32Gb-3200-Mhz-Crucial_48393_2.jpeg",
+				"nombre": "Awesome Aluminum Bike 33",
+				"precio": 71,
+				"stock": 9,
+				"marca": "Frozen Cotton Cheese",
+				"categoria": "Fresh",
+				"detalles": "Ergonomic Shirt made with Concrete for all-day fake support",
+				"foto": "https://avatars.githubusercontent.com/u/6142277",
 				"envio": true,
-				"id": "4",
+				"id": "1",
 				"cantidad": 2
 			},
 			{
-				"nombre": "Teclado",
-				"precio": 345,
-				"stock": 77,
-				"marca": "Genius",
-				"categoria": "PC",
-				"detalles": "Color negro",
-				"foto": "https://http2.mlstatic.com/D_NQ_NP_823492-MLA80531943441_112024-O.webp",
+				"nombre": "celular",
+				"precio": 236,
+				"stock": 34,
+				"marca": "samsung",
+				"categoria": "celulares",
+				"detalles": "64 g",
+				"foto": "https://http2.mlstatic.com/D_NQ_NP_2X_757854-MLA96869651581_102025-F.webp",
 				"envio": true,
 				"id": "5",
-				"cantidad": 1
-			},
-			{
-				"nombre": "Monitor",
-				"precio": 3456,
-				"stock": 22,
-				"marca": "Acer",
-				"categoria": "PC",
-				"detalles": "32 pulgadas",
-				"foto": "https://http2.mlstatic.com/D_NQ_NP_824165-CBT90405283958_082025-O.webp",
-				"envio": true,
-				"id": "6",
 				"cantidad": 1
 			}
 		],
 		"id": "2"
 	},
 	{
-		"fyh": "30/10/2025, 11:23:27",
+		"fyh": "28/11/2025, 11:56:44 a.m.",
 		"pedido": [
 			{
-				"_id": "68ff8dd76a6ba9d70ec557b8",
-				"nombre": "Mouse",
-				"precio": 678,
-				"stock": 22,
-				"marca": "Genius",
-				"categoria": "PC",
-				"detalles": "Color negro",
-				"foto": "https://i5.walmartimages.com/seo/Wired-Mouse-USB-Wired-Computer-Mouse-Mice-1600DPI-3-Adjustable-Levels-4-Button-Ergonomic-Mice-Home-and-Office-Mouse-for-Laptop-PC-Desktop-Notebook_4020cf95-c28d-4fef-9bfa-205a70203442.9b93a603eca5d01ee0dbd14875a59d01.jpeg",
-				"envio": false,
-				"cantidad": 3
+				"nombre": "yogurtera ",
+				"precio": 3654,
+				"stock": 10,
+				"marca": "yelmo",
+				"categoria": "electrodomestico",
+				"detalles": "1.5 litros , yogur griego",
+				"foto": "https://images.fravega.com/f300/c08e9b42e03e72e16e414594c2de1d95.jpg.webp",
+				"envio": true,
+				"id": "2",
+				"cantidad": 2
 			},
 			{
-				"_id": "68ff8e456a6ba9d70ec557bb",
-				"nombre": "Monitor",
+				"nombre": "secador de pelo",
+				"precio": 345,
+				"stock": 23,
+				"marca": "Gamma",
+				"categoria": "cuidado personal",
+				"detalles": "1200 watts rojo",
+				"foto": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTXeG-2ikul3Ir3ns8RW18AiKmnY8GgK9o0KEC2BuZKX1TeN1uS3vF5yC-W70rvLPKYG8XyNV2yYeAoPIvD2zG4eDwysjIWde0jEMEqJGX6_y0hqrglhEXv6uRBL7aU2w9c4lVn550&usqp=CAc",
+				"envio": false,
+				"id": "7",
+				"cantidad": 1
+			},
+			{
+				"nombre": "lavarropas",
 				"precio": 3456,
-				"stock": 22,
-				"marca": "Acer",
-				"categoria": "PC",
-				"detalles": "32 pulgadas",
-				"foto": "https://http2.mlstatic.com/D_NQ_NP_824165-CBT90405283958_082025-O.webp",
+				"stock": 20,
+				"marca": "philco",
+				"categoria": "electrodomestico",
+				"detalles": "800 rpm ",
+				"foto": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTuBbYsoLmoy8nIxFXWHFYaS2O2zgg8xQNYEn6FJwsOh4V94YV-keMX5ETc30yJyQWCJptJ3GdgLgKtVN7xkRXeN29FSg1E5g06iQllIlPTiOiz9QIxeYqfzncKW_vsKVg0Yau-Zg&usqp=CAc",
 				"envio": true,
-				"cantidad": 2
+				"id": "4",
+				"cantidad": 1
 			}
 		],
 		"id": "3"
+	},
+	{
+		"fyh": "28/11/2025, 11:58:34 a.m.",
+		"pedido": [
+			{
+				"nombre": "celular",
+				"precio": 236,
+				"stock": 34,
+				"marca": "samsung",
+				"categoria": "celulares",
+				"detalles": "64 g",
+				"foto": "https://http2.mlstatic.com/D_NQ_NP_2X_757854-MLA96869651581_102025-F.webp",
+				"envio": true,
+				"id": "5",
+				"cantidad": 1
+			}
+		],
+		"id": "4"
+	},
+	{
+		"fyh": "28/11/2025, 12:52:47 p.m.",
+		"pedido": [
+			{
+				"nombre": "Awesome Aluminum Bike 33",
+				"precio": 71,
+				"stock": 9,
+				"marca": "Frozen Cotton Cheese",
+				"categoria": "Fresh",
+				"detalles": "Ergonomic Shirt made with Concrete for all-day fake support",
+				"foto": "https://avatars.githubusercontent.com/u/6142277",
+				"envio": true,
+				"id": "1",
+				"cantidad": 1
+			}
+		],
+		"id": "5"
+	},
+	{
+		"fyh": "29/11/2025, 3:17:36 a.m.",
+		"pedido": [
+			{
+				"nombre": "Awesome Aluminum Bike 33",
+				"precio": 71,
+				"stock": 9,
+				"marca": "Frozen Cotton Cheese",
+				"categoria": "Fresh",
+				"detalles": "Ergonomic Shirt made with Concrete for all-day fake support",
+				"foto": "https://avatars.githubusercontent.com/u/6142277",
+				"envio": true,
+				"id": "1",
+				"cantidad": 1
+			},
+			{
+				"nombre": "yogurtera ",
+				"precio": 3654,
+				"stock": 10,
+				"marca": "yelmo",
+				"categoria": "electrodomestico",
+				"detalles": "1.5 litros , yogur griego",
+				"foto": "https://images.fravega.com/f300/c08e9b42e03e72e16e414594c2de1d95.jpg.webp",
+				"envio": true,
+				"id": "2",
+				"cantidad": 1
+			},
+			{
+				"_id": "692a42fa34b80464b529ed67",
+				"nombre": "batidora",
+				"precio": 234,
+				"stock": 43,
+				"cantidad": 1
+			}
+		],
+		"id": "6"
+	},
+	{
+		"fyh": "30/11/2025, 1:02:08 p.m.",
+		"pedido": [
+			{
+				"nombre": "juguera",
+				"precio": 365,
+				"stock": 5,
+				"marca": "acme",
+				"categoria": "electrodomestico",
+				"detalles": "potencia 900 watt",
+				"foto": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQGJFYI5zklhhvzpVauLKWx6lFyX0B5qf6eDwZ4xs5gxnxH2i6W_GXxGuZR1Nlxylksi_DNUXnoCpr-EvJoteDTHeNXKKCnO6_lrEnPBAaswebsOysEnCgc40z0YCwx7-gzoyYNrJE&usqp=CAc",
+				"envio": true,
+				"id": "3",
+				"cantidad": 3
+			}
+		],
+		"id": "7"
+	},
+	{
+		"fyh": "30/11/2025, 1:27:07 p.m.",
+		"pedido": [
+			{
+				"nombre": "juguera",
+				"precio": 365,
+				"stock": 5,
+				"marca": "acme",
+				"categoria": "electrodomestico",
+				"detalles": "potencia 900 watt",
+				"foto": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQGJFYI5zklhhvzpVauLKWx6lFyX0B5qf6eDwZ4xs5gxnxH2i6W_GXxGuZR1Nlxylksi_DNUXnoCpr-EvJoteDTHeNXKKCnO6_lrEnPBAaswebsOysEnCgc40z0YCwx7-gzoyYNrJE&usqp=CAc",
+				"envio": true,
+				"id": "3",
+				"cantidad": 2
+			},
+			{
+				"nombre": "yogurtera ",
+				"precio": 3654,
+				"stock": 10,
+				"marca": "yelmo",
+				"categoria": "electrodomestico",
+				"detalles": "1.5 litros , yogur griego",
+				"foto": "https://images.fravega.com/f300/c08e9b42e03e72e16e414594c2de1d95.jpg.webp",
+				"envio": true,
+				"id": "2",
+				"cantidad": 1
+			}
+		],
+		"id": "8"
+	},
+	{
+		"fyh": "30/11/2025, 5:43:39 p.m.",
+		"pedido": [
+			{
+				"nombre": "juguera",
+				"precio": 365,
+				"stock": 5,
+				"marca": "acme",
+				"categoria": "electrodomestico",
+				"detalles": "potencia 900 watt",
+				"foto": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQGJFYI5zklhhvzpVauLKWx6lFyX0B5qf6eDwZ4xs5gxnxH2i6W_GXxGuZR1Nlxylksi_DNUXnoCpr-EvJoteDTHeNXKKCnO6_lrEnPBAaswebsOysEnCgc40z0YCwx7-gzoyYNrJE&usqp=CAc",
+				"envio": true,
+				"id": "3",
+				"cantidad": 2
+			}
+		],
+		"id": "9"
 	}
 ]

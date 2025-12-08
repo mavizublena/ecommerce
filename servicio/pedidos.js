@@ -13,13 +13,17 @@ class Servicio {
     }
 
     obtenerPedidos = async function() {
+
+               
         const pedidos = await this.#model.obtenerPedidos()
-        return pedidos
+        return pedidos 
     }
 
     guardarPedido = async pedido => {
-        const pedidoGuardado = await this.#model.guardarPedido(pedido)
-        return pedidoGuardado
+
+        
+         const pedidoGuardado = await this.#model.guardarPedido(pedido)
+        return pedidoGuardado 
     }
 }
 

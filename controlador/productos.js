@@ -1,12 +1,10 @@
 import Servicio from '../servicio/productos.js'
 
-
 class Controlador {
     #servicio = null
 
     constructor() {
         this.#servicio = new Servicio()
-        //this.obtenerProductos = this.obtenerProductos.bind(this) // (1)
     }
 
     obtenerProductos = async (req,res) => {
@@ -24,7 +22,6 @@ class Controlador {
         try {
             const producto = req.body
 
-            //validación genérica
             if(!Object.keys(producto).length) throw new Error('El producto está vacío')
 
             const productoGuardado = await this.#servicio.guardarProducto(producto)
@@ -59,6 +56,5 @@ class Controlador {
         }            
     }
 }
-
 
 export default Controlador
