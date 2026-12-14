@@ -1,0 +1,88 @@
+.inicio{
+    height:auto;
+    min-height: 80vh;
+    background-color: rgb(205, 213, 218);
+    padding: 25px;
+    text-align: center;
+}
+.inicio h1{
+    text-decoration: underline;
+}
+
+.inicio section img{
+    width: 150px;
+    margin-bottom: 15px;
+    
+  }
+  .inicio section img:hover{
+    transform: scale(1.5);
+    transition: 0.7s ;
+  }
+
+.inicio section {
+    border: 3px solid rgb(243, 151, 12);
+    
+box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+    
+   
+    width: 350px;
+    padding: 15px;
+    background-color: rgb(128, 113, 110);
+    color: white;
+    margin: 25px;
+    border-radius: 15px;
+}
+
+.inicio section h3{
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-decoration: underline;
+    color: rgb(228, 238, 235);
+    font-style: italic;
+}
+
+.inicio .section-cards-header h1{
+    color:rgb(44, 42, 42);
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    
+}
+
+.inicio .section-cards-body{
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+      
+ 
+}
+
+.inicio .section-cards-body p {
+    text-align: start;
+
+}
+ .inicio section p{
+    margin-bottom: 10px;
+
+ }
+.inicio section button {
+    border-radius: 8px;
+    background-color: rgb(241, 151, 14);
+    margin-left: 15px;
+    cursor: pointer;
+      
+}
+.inicio button:hover{
+    transform: scale(2);
+    
+    
+}
+ 
+@media (max-width: 900px){
+    .section-cards-body p:nth-of-type(2) , p:nth-of-type(4) {
+        display: none;
+        
+    
+    }
+}

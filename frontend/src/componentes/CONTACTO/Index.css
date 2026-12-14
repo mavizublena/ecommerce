@@ -1,0 +1,53 @@
+.contacto li {
+    list-style: none;
+}
+
+
+.contacto{
+    height:auto;
+    padding: 20px;
+    background-color: #ddd;
+}
+
+.contacto h1{
+    text-align: left;
+    margin: 20px 25px 30px 25px;
+    text-decoration: underline;
+    text-transform: capitalize;
+    color: #221918;
+     
+    
+}
+
+.contacto label{
+    color: #1f2901;
+    display: block;
+    margin-bottom: 5px;
+    
+    font-size: x-large;
+    font-weight: bold;
+}
+
+.contacto button{
+    
+    
+    text-align: center;
+    width: 25%;
+    height: 60px;
+    margin: 25px 35px;
+    display: inline-block;
+    background-color: #3d5732;
+    color: #f2f8f2;
+    font-size: 20px;
+    border-radius: 10px;
+}
+
+.contacto input{
+    width:70%;
+    height: 40px;
+    border-radius: 5px;
+    font-size: 18px;
+    background-color: #dae3e9;
+    margin-bottom: 10px;
+}
+
